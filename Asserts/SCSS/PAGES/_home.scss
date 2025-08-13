@@ -21,7 +21,9 @@
         h3 {
             font-size: 2.5rem;
             margin-bottom: 10px;
-
+            .hello{
+                color:#ffcc00;
+            }
             .name
                 {
                 color: rgb(133, 29, 133);
@@ -31,13 +33,12 @@
         p {
             font-size: 1.2rem;
             margin-bottom: 20px;
-            color: black;
+            color:#ffcc00 ;
         }
 
         .btn {
             display: inline-block;
             margin: 5px 0;
-            background: $skin-color;
             color: white;
             border-radius: 5px;
             font-weight: 600;
@@ -186,3 +187,4 @@
     #mobile-nav{
         display:none;
     }
+    
