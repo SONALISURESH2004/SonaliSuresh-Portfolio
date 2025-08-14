@@ -702,23 +702,30 @@ p {
   margin-right: 2rem;
 }
 
-.project {
-  background-color: #f0f0f5;
-  padding: 20px;
-  border-radius: 10px;
-  margin-bottom: 20px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-}
 
-.project h2 {
-  color: #333;
-  margin-bottom: 10px;
-}
-
-.project p {
+.project-desc {
+  font-size: 0.95rem;
   color: #555;
-  line-height: 1.6;
+  margin-bottom: 15px;
 }
+
+/* Tags */
+.tags {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.tag {
+  background: #f0f0f0;
+  color: #333;
+  padding: 6px 14px;
+  border-radius: 50px; /* Oval Shape */
+  font-size: 0.85rem;
+  font-weight: 500;
+
 
 /* EXPERIENCE SECTION */
 #experience {
