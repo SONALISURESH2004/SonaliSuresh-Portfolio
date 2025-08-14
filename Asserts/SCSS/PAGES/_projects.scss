@@ -56,4 +56,26 @@
   margin-right:2rem;
   
 }
+.project-desc {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 15px;
+}
 
+/* Tags */
+.tags {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.tag {
+  background: #f0f0f0;
+  color: #333;
+  padding: 6px 14px;
+  border-radius: 50px; /* Oval Shape */
+  font-size: 0.85rem;
+  font-weight: 500;
+}
