@@ -686,6 +686,30 @@ p {
   margin-right: 2rem;
 }
 
+.project-desc {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.tag {
+  background: #f0f0f0;
+  color: #333;
+  padding: 6px 14px;
+  border-radius: 50px; /* Oval Shape */
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
 /* EXPERIENCE SECTION */
 #experience {
   position: relative;
@@ -1283,30 +1307,6 @@ article .icon {
     height: 60vh;
     background-color: rgb(242, 223, 223);
   }
-  .project-desc {
-  font-size: 0.95rem;
-  color: #555;
-  margin-bottom: 15px;
-}
-
-/* Tags */
-.tags {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 15px;
-}
-
-.tag {
-  background: #f0f0f0;
-  color: #333;
-  padding: 6px 14px;
-  border-radius: 50px; /* Oval Shape */
-  font-size: 0.85rem;
-  font-weight: 500;
-}
-
 }
 @media (min-width: 320) and (max-width: 768px) {
   body {
@@ -1703,30 +1703,6 @@ article .icon {
     margin-bottom: 1.5rem;
     text-align: center;
   }
-  .project-desc {
-  font-size: 0.95rem;
-  color: #555;
-  margin-bottom: 15px;
-}
-
-/* Tags */
-.tags {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 15px;
-}
-
-.tag {
-  background: #f0f0f0;
-  color: #333;
-  padding: 6px 14px;
-  border-radius: 50px; /* Oval Shape */
-  font-size: 0.85rem;
-  font-weight: 500;
-}
-
 }
 @media screen and (max-width: 320px) {
   body {
@@ -2128,30 +2104,6 @@ article .icon {
     margin-bottom: 1.5rem;
     text-align: center;
   }
-  .project-desc {
-  font-size: 0.95rem;
-  color: #555;
-  margin-bottom: 15px;
-}
-
-/* Tags */
-.tags {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 15px;
-}
-
-.tag {
-  background: #f0f0f0;
-  color: #333;
-  padding: 6px 14px;
-  border-radius: 50px; /* Oval Shape */
-  font-size: 0.85rem;
-  font-weight: 500;
-}
-
 }
 @media screen and (min-width: 320px) and (max-width: 480px) {
   body {
@@ -2625,7 +2577,7 @@ article .icon {
   padding: 10px;
   transition: transform 0.3s ease;
   text-align: center;
-  background-color:rgb(242, 223, 223);;
+  background-color: rgb(242, 223, 223);
 }
 
 /* Remove right margin from every 2nd item */
@@ -2652,29 +2604,6 @@ article .icon {
 
 .certificate-card:hover {
   transform: translateY(-5px);
-}
-.project-desc {
-  font-size: 0.95rem;
-  color: #555;
-  margin-bottom: 15px;
-}
-
-/* Tags */
-.tags {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 15px;
-}
-
-.tag {
-  background: #f0f0f0;
-  color: #333;
-  padding: 6px 14px;
-  border-radius: 50px; /* Oval Shape */
-  font-size: 0.85rem;
-  font-weight: 500;
 }
 
 /* Responsive - stack all cards */
@@ -2726,26 +2655,3 @@ article .icon {
 .email-icon {
   height: 2.5rem;
 }/*# sourceMappingURL=main.css.map */
-.project-desc {
-  font-size: 0.95rem;
-  color: #555;
-  margin-bottom: 15px;
-}
-
-/* Tags */
-.tags {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 15px;
-}
-
-.tag {
-  background: #f0f0f0;
-  color: #333;
-  padding: 6px 14px;
-  border-radius: 50px; /* Oval Shape */
-  font-size: 0.85rem;
-  font-weight: 500;
-}
