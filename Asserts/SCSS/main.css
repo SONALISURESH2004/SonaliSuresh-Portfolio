@@ -651,31 +651,32 @@ p {
 /* Container for all projects */
 .experience-details-container1 {
   display: flex;
-  justify-content: center; /* center row on desktop */
-  gap: 2rem;
-  flex-wrap: nowrap; /* keep one row on desktop */
-  max-width: 1200px; /* allow enough space for multiple cards */
+  justify-content: center;
+  flex-wrap: wrap; /* allow wrapping */
+  max-width: 1200px; /* fixed width to prevent stretching */
   margin: 0 auto;
+  padding: 0 20px;
 }
 
 /* Inner wrapper for project cards */
 .proj-containers1 {
   display: flex;
+  flex-wrap: wrap; /* allow wrapping */
   gap: 30px;
-  flex-wrap: nowrap;
+  justify-content: center; /* keep cards centered */
 }
 
-/* Individual project card */
+/* Project cards */
 .details-container {
   background: rgb(242, 223, 223);
-  width: 300px;
   border-radius: 15px;
   padding: 15px;
   text-align: left;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   box-sizing: border-box;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-  flex: 0 0 300px;
+  flex: 0 0 300px; /* fixed width */
+  max-width: 300px; /* don’t stretch */
 }
 
 .details-container:hover {
@@ -685,9 +686,11 @@ p {
 
 .project-img {
   width: 100%;
-  height: auto;
+  height: 200px; /* fixed height */
   border-radius: 10px;
   margin-bottom: 10px;
+  -o-object-fit: cover;
+     object-fit: cover; /* crop instead of stretching */
 }
 
 .project-title {
@@ -739,31 +742,24 @@ p {
   background: rgba(133, 29, 133, 0.85);
 }
 
-/* Desktop */
+/* Desktop (≥1025px) → 3 per row */
 @media (min-width: 1025px) {
-  .experience-details-container1 {
-    flex-wrap: nowrap; /* keep in one row */
-  }
-}
-/* Tablet */
-@media (max-width: 1024px) {
-  .experience-details-container1 {
-    flex-wrap: wrap;
+  .proj-containers1 {
     justify-content: center;
-    gap: 15px;
-  }
-  .details-container {
-    width: 45%;
   }
 }
-/* Mobile */
-@media (max-width: 768px) {
-  .experience-details-container1 {
-    flex-direction: column;
-    align-items: center;
-  }
+/* Tablet (769px–1024px) → 2 per row */
+@media (max-width: 1024px) {
   .details-container {
-    width: 90%;
+    flex: 0 0 calc(50% - 30px);
+    max-width: calc(50% - 30px);
+  }
+}
+/* Mobile (≤768px) → 1 per row */
+@media (max-width: 768px) {
+  .details-container {
+    flex: 0 0 90%;
+    max-width: 90%;
   }
 }
 /* EXPERIENCE SECTION */
